@@ -1,0 +1,55 @@
+:root{
+    --color0: #ffffff;
+    --color1:#7CFC00;
+    --color2:#ADFF2F;
+    --color3:#32CD32;
+    --color4:#008000;
+    --color5:#006400;
+
+    --solid-border: 0.5px solid #000000;
+    --dashed-border: 0.5px dashed #000000;
+}
+
+.available-0{
+    background-color: var(--color0);
+}
+.available-1{
+    background-color: var(--color1);
+}
+.available-2{
+    background-color: var(--color2);
+}
+.available-3{
+    background-color: var(--color3);
+}
+.available-4{
+    background-color: var(--color4);
+}
+.available-5{
+    background-color: var(--color5);
+}
+
+.sharp td{
+    border-bottom: var(--solid-border);
+}
+
+.half td{
+    border-bottom: var(--dashed-border);
+}
+
+table{
+    margin: auto;
+}
+
+#legend-gradient{
+  width: 75%;
+  height: 15px;
+  background-image: linear-gradient(90deg, 
+  var(--color0) 0% 16%, 
+  var(--color1) 16% 33%, 
+  var(--color2) 33% 49%, 
+  var(--color3) 49% 66%, 
+  var(--color4) 66% 83%, 
+  var(--color5) 83% 100%
+  );
+}
